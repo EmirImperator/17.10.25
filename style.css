@@ -1,0 +1,157 @@
+body {
+    /* Основные стили страницы */
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 50px 20px;
+    margin: 0;
+}
+
+.page {
+    /* Общий стиль для контейнеров страницы (входа и магазина) */
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#login-page {
+    max-width: 400px;
+}
+
+#shop-page {
+    max-width: 900px;
+}
+
+.hidden {
+    /* Класс для скрытия элементов */
+    display: none !important;
+}
+
+/* -------------------- Стили для Формы Входа -------------------- */
+h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.input-group input[type="text"],
+.input-group input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    background-color: #007bff;
+    color: white;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Стили для Сообщения об Ошибке */
+.error-message {
+    color: #dc3545; /* Красный цвет */
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* -------------------- Стили для Страницы Магазина -------------------- */
+#welcome-message {
+    color: #28a745;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h3 {
+    text-align: center;
+    color: #333;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.product-card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.product-card h4 {
+    margin-top: 0;
+    color: #007bff;
+    font-size: 1.2em;
+}
+
+.product-card p {
+    color: #666;
+    margin: 5px 0;
+}
+
+.product-card .price {
+    font-weight: bold;
+    color: #dc3545;
+    font-size: 1.3em;
+    margin: 15px 0;
+}
+
+.product-card button {
+    width: auto;
+    padding: 8px 20px;
+}

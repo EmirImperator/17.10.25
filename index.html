@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход и Магазин</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-page" class="page">
+        <h2>Вход</h2>
+        <form id="login-form">
+            <div class="input-group">
+                <label for="login-username">Логин:</label>
+                <input type="text" id="login-username" required>
+            </div>
+            <div class="input-group">
+                <label for="login-password">Пароль:</label>
+                <input type="password" id="login-password" required>
+            </div>
+            <p id="login-message" class="error-message hidden">Неверный логин или пароль.</p>
+            <button type="submit">Подтвердить</button>
+        </form>
+    </div>
+
+    <div id="shop-page" class="page hidden">
+        <h2 id="welcome-message">Добро пожаловать!</h2>
+        <h3>Наши Часы</h3>
+        <div id="watches-container" class="product-container">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
